@@ -1,4 +1,4 @@
-# wiki
+# about
 
 htemulator is a thing that makes all emulators into a single website thats unblocked i guess.
 
